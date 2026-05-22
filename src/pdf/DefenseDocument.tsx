@@ -1,35 +1,10 @@
 import React from "react"
-import {
-  Document,
-  Page,
-  Text,
-  View,
-  StyleSheet,
-  Font,
-} from "@react-pdf/renderer"
-
-Font.register({
-  family: "Inter",
-  fonts: [
-    {
-      src: "https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKDuKmMIavI1wQ3g.ttf",
-      fontWeight: 400,
-    },
-    {
-      src: "https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKDuKmMIavI1oQ3g.ttf",
-      fontWeight: 600,
-    },
-    {
-      src: "https://fonts.gstatic.com/s/inter/v18/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKDuKmMIavI1wQ3g.ttf",
-      fontWeight: 700,
-    },
-  ],
-})
+import { Document, Page, Text, View, StyleSheet } from "@react-pdf/renderer"
 
 const styles = StyleSheet.create({
   page: {
     padding: 48,
-    fontFamily: "Inter",
+    fontFamily: "Helvetica",
     fontSize: 10,
     color: "#1a1a1a",
     backgroundColor: "#ffffff",
